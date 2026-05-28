@@ -2,35 +2,43 @@
 @import url("https://fonts.googleapis.com/css?family=Tangerine");
 @import url("https://use.fontawesome.com/releases/v6.1.2/css/all.css");
 
-body { background-color: #DFE2DF; }
+body { background-color: #EF6DC9; }
 
 h1 {
-  color: #BA5A31;
-  /* font-family: 'Arial', Arial; */
-  font-family: fantasy;
+  color: #19082B;
+  font-family: cursive;
   font-size: 25px;
   text-shadow: 3px 3px 3px #a7a6a6
 }
 
 h2 {
-  color: #6A0439;
+  color: #3C1366;
   font-family: 'Tangerine', serif;
   text-shadow: 3px 3px 3px #F9B9C3;
   font-size: 33px;
+  font-weight: bolder;
 }
 
 p {
-  color: #3A732F;
-  font-family: 'Tangerine', serif;
+  color: #25041B;
+  font-family: cursive;
+  font-weight: bold;
   text-shadow: 3px 3px 3px #F9B9C3;
-  font-size: 33px
+  font-size: 18px;
 }
 
-a { color: #7D83FF; }  a:hover { color: #D4DCFF; }
+li {
+  color: grey;
+  font-family: cursive;
+  text-shadow: 3px 3px 3px #F9B9C3;
+  font-size: 18px;
+}
+
+a { color: #EF6DC9; }  a:hover { color: #7D83FF; }
 
 .container {
-    max-width: 800px;
-    background: lavenderblush;
+    width: fit-content;;
+    background: #25041B;
     margin: 0px auto;
     padding: 55px;
     display: flex;
@@ -40,24 +48,27 @@ a { color: #7D83FF; }  a:hover { color: #D4DCFF; }
 }
 
 .card {
-  background-color: antiquewhite;
-  /* height: 333px; */
+  background-color: #FCE3F5;
+  width: auto;
   padding: 16px;
   border-radius: 18px;
+  border-style: dashed;
+  border-color: cadetblue;
 }
 
-.tall {
-  height: 373px;
-}
-
-.short {
-  height: 131px;
+.flex {
+  display: flex;
+  flex-direction: row;
+  row-gap: 30px;
 }
 
 .text-center {
   text-align: center;
 }
 
+.text-justify {
+  text-align: justify;
+}
 @media (max-width: 960px) {
   /* For a screen < 960px, this CSS will be read */
   .container {

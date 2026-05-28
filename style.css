@@ -10,7 +10,15 @@ h1 {
   font-size: 25px;
   text-shadow: 3px 3px 3px #a7a6a6
 }
-
+.profpic {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  overflow: hidden; /* Clips the image into the circular shape */
+  border: 3px solid #fff;
+  border-style: groove;
+  border-color: #25041B;
+}
 h2 {
   color: #3C1366;
   font-family: 'Tangerine', serif;
@@ -53,7 +61,7 @@ a { color: #EF6DC9; }  a:hover { color: #7D83FF; }
   padding: 16px;
   border-radius: 18px;
   border-style: dashed;
-  border-color: cadetblue;
+  border-color: #EF6DC9;
 }
 
 .flex {
